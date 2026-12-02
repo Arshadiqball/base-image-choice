@@ -1,0 +1,7 @@
+{
+  "options": [
+    "python:3.12-slim",
+    "python:3.11-slim"
+  ],
+  "chosen": "python:3.12-slim"
+}
